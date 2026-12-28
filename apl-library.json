@@ -1,0 +1,20 @@
+{
+  "name": "pydmnrules_mcp",
+  "package": "pydmnrules-mcp-server",
+  "version": "1.0.0",
+  "title": "مكتبة pydmnrules_mcp للغة APL",
+  "description": "مكتبة pydmnrules_mcp للغة APL. كلمات عربية للغة APL تلف حزمة pydmnrules_mcp.",
+  "entry": "pydmnrules_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydmnrules-mcp-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydmnrules_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydmnrules_mcp"
+}
