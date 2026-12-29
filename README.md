@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة pydmnrules_mcp للغة APL
 
 مكتبة pydmnrules_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydmnrules_mcp`.
